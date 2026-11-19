@@ -45,6 +45,6 @@ CI/CD     → GitHub Actions
 
 ---
 
-> **Proyecto académico** — Curso de Ingeniería de Software  
-> Universidad · Ciclo 2026-I
+> Proyecto académico — Herramientas de Desarrollo
+> Universidad UTP· Año 2026
 
